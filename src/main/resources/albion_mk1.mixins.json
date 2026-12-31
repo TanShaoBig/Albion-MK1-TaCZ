@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "cn.tanshao.albionmk1.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": ["ZoomMixin", "RefitMixin"],
+  "client": [
+    "AttachmentMixin", "OpticIndexMixin", "VisionMixin", "LensMixin", "SwordModelMixin",
+    "ShootMixin", "AimMixin", "InspectMixin", "ArmsMixin", "HeldItemMixin", "ConstraintMixin",
+    "CameraMixin", "ActionCameraMixin", "SensitivityMixin", "IronViewMixin", "ThermalMaskMixin", "BeamMixin"
+  ],
+  "injectors": {"defaultRequire": 1}
+}

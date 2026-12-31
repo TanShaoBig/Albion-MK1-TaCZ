@@ -1,0 +1,33 @@
+modLoader = "javafml"
+loaderVersion = "[47,48)"
+license = "GPL-3.0 (code) / CC BY-NC 4.0 (original art) / separate audio terms"
+issueTrackerURL = "https://github.com/TanShaoBig/Albion-MK1-TaCZ/issues"
+[[mods]]
+modId = "albion_mk1"
+version = "${mk1Version}"
+displayName = "阿尔比昂初号机"
+displayURL = "https://github.com/TanShaoBig/Albion-MK1-TaCZ"
+authors = "Albion Open Source Project"
+description = '''内置 MK1 系列枪包、风眼瞄具和湖中剑，安装本模组和 TaCZ 即可游玩。
+Includes the MK1 gun pack, Windeye optics and the Lake Sword. Requires TaCZ.'''
+
+[[dependencies.albion_mk1]]
+modId = "forge"
+mandatory = true
+versionRange = "[47.4.0,48)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.albion_mk1]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.albion_mk1]]
+modId = "tacz"
+mandatory = true
+versionRange = "[1.2.0-hotfix2]"
+ordering = "AFTER"
+side = "BOTH"

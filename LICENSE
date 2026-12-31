@@ -1,0 +1,55 @@
+MK1·隼  |  Albion MK1 for TaCZ
+炭烧工作室 · Albion Open Source Project
+
+本发行包分项授权。使用内含美术资源的完整模组须遵守下列非商业条款。
+本声明适用于本次发布的 Java 版 TaCZ 附属，不改变其他项目或先前版本已授予的权利。
+
+一、自有美术资源    CC BY-NC 4.0
+
+本项目享有授权权利的枪械及配件模型、贴图、图标、湖中剑等动画，以及配套封面中的原创美术，
+按「知识共享 署名—非商业性使用 4.0 国际」许可。适用范围包括内置枪包的 geo_models、
+textures 和 animations 下的原创美术内容，不包括程序、第三方内容或音频。
+
+允许依照协议进行非商业使用、分享及改编。分享时请注明原作者和来源，附上许可链接或全文，
+保留相关版权与免责声明，并标明所作的改动。未经另行授权，不得将上述资源用于商业目的，
+例如出售含这些资源的模组、将它们打包收费出售或用作付费解锁内容。
+
+署名建议    MK1·隼  /  炭烧工作室 · Albion Open Source Project
+项目主页    https://github.com/TanShaoBig/Albion-MK1-TaCZ
+中文条文    https://creativecommons.org/licenses/by-nc/4.0/legalcode.zh-hans
+协议全文    LICENSES/CC-BY-NC-4.0.txt
+
+二、程序代码    GNU GPL 第 3 版
+
+本附属的 Java 源码及其编译结果、Lua、着色器代码、随附构建脚本和程序配置按 GNU GPL v3
+提供。美术资源的非商业条款不限制 GPL 对上述代码授予的权利，包括单独使用和商业使用代码。
+分发 GPL 所涵盖的作品时应遵守其源码、许可与通知要求。程序按原样提供，不提供任何担保。
+可从项目主页选择与模组版本相同的 v 版本标签取得对应源码和构建说明。
+协议全文    LICENSES/GPL-3.0.txt
+
+三、音效及外部内容
+
+随模组分发的音效单独授权。第三方音效权利归各自权利人，本声明不对其授予单独提取、
+再许可或另作他用的权利。详情见 NOTICE.txt。外部依赖遵循各自许可。
+
+以上为许可范围说明。各部分的权利义务以所列完整协议及适用的单独授权为准。
+
+English
+
+Original art by 炭烧工作室 · Albion Open Source Project, including the models,
+textures, icons, animations and original cover art, is licensed under Creative
+Commons Attribution-NonCommercial 4.0 International. Give appropriate credit,
+link to the license and indicate changes. Commercial use of these assets,
+including selling copies of the mod containing them, requires separate permission.
+https://creativecommons.org/licenses/by-nc/4.0/
+
+The program code, including compiled Java code, Lua, shader code, build scripts
+and program configuration, is provided under the GNU General Public License,
+version 3. The noncommercial terms for artwork impose no additional conditions
+on GPL-covered code. This program comes without any warranty. The corresponding
+source and build instructions are available under the matching version tag at
+https://github.com/TanShaoBig/Albion-MK1-TaCZ
+
+Sound effects are separately licensed for distribution with the mod. No
+standalone rights to third-party audio are granted here. See NOTICE.txt.
+External dependencies retain their own licenses. See LICENSES/ for full terms.

@@ -1,0 +1,17 @@
+MK1·隼  |  Albion MK1 for TaCZ
+炭烧工作室 · Albion Open Source Project
+https://github.com/TanShaoBig/Albion-MK1-TaCZ
+
+本项目为 Minecraft Java 版的独立 TaCZ 附属。请另行安装 Minecraft、Forge 和 TaCZ。
+本发行包不含上述依赖的安装文件，也不代表其开发团队。
+
+本版保留原配音。枪声与动作声包含 COD20、MCW 等第三方素材及混音，湖中剑使用音效 HUB
+制作的分层音效。相关音效随模组提供，权利归各自权利人，未按 GPL 或 CC BY-NC 另行授权。
+自有美术资源的禁止商用条款及程序代码的许可说明见 LICENSE。
+
+This independent add-on requires separate installations of Minecraft, Forge
+and Timeless and Classics Zero. Those products are not included.
+The original audio mix includes third-party sounds such as COD20 and MCW
+effects, and layered Lake Sword cues produced with Sound HUB. Those sounds
+remain the property of their respective owners and are not licensed under
+the code or artwork licenses. See LICENSE for the scope of each license.

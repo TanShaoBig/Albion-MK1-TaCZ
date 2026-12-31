@@ -1,0 +1,94 @@
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+
+version = file('VERSION').getText('UTF-8').trim()
+group = 'cn.tanshao.albionmk1'
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        client {
+            workingDirectory project.file('run')
+            mods { albion_mk1 { source sourceSets.main } }
+        }
+    }
+}
+
+repositories {
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.0'
+    implementation fg.deobf('maven.modrinth:timeless-and-classics-zero:AZ6eoM0j')
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+}
+
+jar {
+    archiveBaseName = 'Albion-MK1-Forge-1.20.1'
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    manifest.attributes 'Implementation-Version': project.version, 'MixinConfigs': 'albion_mk1.mixins.json'
+    finalizedBy 'reobfJar'
+}
+
+def python = providers.gradleProperty('python').getOrElse('python')
+def stagedPack = layout.buildDirectory.file("generated/gunpack/Albion-MK1-TaCZ-${project.version}.zip")
+
+def assetJar = file(providers.gradleProperty('assetJar').getOrElse(
+        "input/Albion-MK1-Forge-1.20.1-${project.version}.jar"))
+
+tasks.register('gunpack', Exec) {
+    inputs.files('prepare_pack.py', 'mk1.lua', 'VERSION', 'assets.sha256', 'LICENSE', 'NOTICE.txt')
+    inputs.dir('LICENSES')
+    inputs.file(assetJar)
+    outputs.file(stagedPack)
+    commandLine python, '-B', 'prepare_pack.py', assetJar.absolutePath, stagedPack.get().asFile.absolutePath
+}
+
+processResources {
+    dependsOn gunpack
+    filteringCharset = 'UTF-8'
+    inputs.property 'mk1Version', project.version
+    filesMatching('META-INF/mods.toml') { expand(mk1Version: project.version) }
+    from(projectDir) {
+        include 'LICENSE', 'NOTICE.txt', 'LICENSES/*.txt'
+    }
+    from({ zipTree(stagedPack.get().asFile) }) {
+        into 'assets/albion_mk1/custom/albion_mk1_builtin'
+    }
+}
+
+tasks.register('verifyBlade', JavaExec) {
+    dependsOn testClasses
+    classpath = files(sourceSets.test.output, sourceSets.main.output, configurations.compileClasspath)
+    mainClass = 'cn.tanshao.albionmk1.BladeStateChecks'
+}
+
+tasks.register('verifyOptics', JavaExec) {
+    dependsOn testClasses
+    classpath = files(sourceSets.test.output, sourceSets.main.output, configurations.compileClasspath)
+    mainClass = 'cn.tanshao.albionmk1.OpticChecks'
+}
+
+check.dependsOn verifyBlade, verifyOptics
+
+def releaseJar = tasks.named('jar').flatMap { it.archiveFile }
+
+tasks.register('bundle', Copy) {
+    dependsOn check, 'reobfJar'
+    from releaseJar
+    into layout.buildDirectory.dir('distributions')
+}
+
+build.dependsOn bundle

@@ -4,6 +4,8 @@
 
 **阿尔比昂初号机 · TaCZ 先锋体验版**　｜　炭烧工作室 × Albion
 
+**模型作者：夭蛹**　｜　**动画作者：枫叶**
+
 [下载 1.0.4 JAR](https://github.com/TanShaoBig/Albion-MK1-TaCZ/releases/download/v1.0.4/Albion-MK1-Forge-1.20.1-1.0.4.jar)　·　[版本说明](https://github.com/TanShaoBig/Albion-MK1-TaCZ/releases/tag/v1.0.4)　·　[反馈问题](https://github.com/TanShaoBig/Albion-MK1-TaCZ/issues)　·　[English](#english)
 
 给 MK1 装上湖中剑抵肩，松开瞄准，按 `K` 把枪托拔出来。剑柄伸长，青蓝色剑刃亮起。点按攻击挥出一刀，长按接完五连斩，再按 `K` 收剑。回到步枪时，原来的配装和余弹都还在。
